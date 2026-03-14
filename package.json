@@ -155,7 +155,7 @@
     "@typescript-eslint/utils": "^8.45.0",
     "@typescript/native-preview": "^7.0.0-dev.20260306",
     "@vscode/component-explorer": "^0.1.1-24",
-    "@vscode/component-explorer-cli": "^0.1.1-20",
+    "@vscode/component-explorer-cli": "^0.1.1-21",
     "@vscode/gulp-electron": "1.41.0",
     "@vscode/l10n-dev": "0.0.35",
     "@vscode/telemetry-extractor": "^1.20.2",
@@ -180,7 +180,7 @@
     "event-stream": "3.3.4",
     "fancy-log": "^1.3.3",
     "glob": "^5.0.13",
-    "gulp": "^4.0.0",
+    "gulp": "^5.0.1",
     "gulp-azure-storage": "^0.12.1",
     "gulp-bom": "^3.0.0",
     "gulp-buffer": "0.0.2",
@@ -192,7 +192,7 @@
     "gulp-plumber": "^1.2.0",
     "gulp-rename": "^1.2.0",
     "gulp-replace": "^0.5.4",
-    "gulp-sourcemaps": "^3.0.0",
+    "gulp-sourcemaps": "^2.6.5",
     "gulp-svgmin": "^4.1.0",
     "husky": "^0.13.1",
     "innosetup": "^6.4.1",
@@ -229,6 +229,10 @@
     "yaserver": "^0.4.0"
   },
   "overrides": {
+    "@actions/github": "^9.0.0",
+    "@appium/logger": {
+      "lodash": "4.17.23"
+    },
     "node-gyp-build": "4.8.1",
     "kerberos@2.1.1": {
       "node-addon-api": "7.1.0"
